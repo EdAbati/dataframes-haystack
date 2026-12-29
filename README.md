@@ -17,7 +17,6 @@
 > Security issues will not be fixed. Existing releases remain available on PyPI.
 >
 > **Migrating away:**
-> - For backend-agnostic dataframe code, use [`narwhals`](https://narwhals-dev.github.io/narwhals/) with [`pandas`](https://pandas.pydata.org/) or [`polars`](https://pola.rs/).
 > - For CSV files, use Haystack's built-in [`CSVToDocument`](https://docs.haystack.deepset.ai/docs/csvtodocument) with `conversion_mode="row"` (available since Haystack v3.4.0).
 > - For Excel files, use [`XLSXToDocument`](https://docs.haystack.deepset.ai/docs/xlsxtodocument).
 > - For other formats (e.g. Parquet, JSON, etc.), you can build a [custom component](https://docs.haystack.deepset.ai/docs/custom-components) using [`narwhals`](https://narwhals-dev.github.io/narwhals/), [`polars`](https://pola.rs/), or [`pandas`](https://pandas.pydata.org/) alongside the Haystack `Document` class.
